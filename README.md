@@ -41,7 +41,7 @@ hysteria2://v091qdINXDGSRwqBl9LqXg@77.232.38.54:23443?sni=ge1.the-tech.studio&al
 hysteria2://v091qdINXDGSRwqBl9LqXg@77.232.40.108:23443?sni=ge1.the-tech.studio&alpn=h3&insecure=0#🇨🇦 Быстрый⚡️| 14
 hysteria2://v091qdINXDGSRwqBl9LqXg@170.168.16.243:23443?sni=ge1.the-tech.studio&alpn=h3&insecure=0#🇨🇦 Быстрый⚡️| 15
 hysteria2://v091qdINXDGSRwqBl9LqXg@188.120.226.125:21443?sni=ge1.the-tech.studio&alpn=h3&insecure=0#🇪🇺 Быстрый⚡️| 16
-hysteria2://v091qdINXDGSRwqBl9LqXg@77.232.38.54:21443?sni=ge1.the-tech.studio&alpn=h3&insecure=0#🇪🇺 Быстрый⚡️| 
+hysteria2://v091qdINXDGSRwqBl9LqXg@77.232.38.54:21443?sni=ge1.the-tech.studio&alpn=h3&insecure=0#🇪🇺 Быстрый⚡️| 17
 
 vless://a64d2baf-fb07-432f-9a54-5b9931b30cfb@48.103.138.77:443?encryption=none&type=tcp&security=reality&flow=xtls-rprx-vision&sni=www.sciencedirect.com&pbk=05ZMGI4Lq1IkIUXt77kc2SA-q9IDf9I08tK2oPUl1k4&sid=a2b2c4d4a1b2c3d5&fp=firefox#🇺🇸 ISM 444 VPN 1
 vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@188.120.226.125:46107?encryption=none&type=tcp&security=reality&sni=netherlands.the-tech.studio&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&sid=bc24914f1d0cb2d7&fp=firefox#🇺🇸 ISM 444 VPN 2
