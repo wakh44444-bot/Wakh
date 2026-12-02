@@ -27,7 +27,10 @@ vless://3a08f246-48ef-403d-973e-3a590eb63a8f@ionos.xvanta.online:443?flow=xtls-r
 vless://3a08f246-48ef-403d-973e-3a590eb63a8f@ionos.xvanta.online:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=ionos.xvanta.online&fp=firefox&pbk=H5OOR_5KRjgbKmvmr3JRA1POMXM8IbP15u59M56pNS4&sid=cf2aca5cb3353afc&type=tcp&headerType=none#🇪🇸 Турбо-Заглушка 💥 4
 vless://3a08f246-48ef-403d-973e-3a590eb63a8f@nl1.vanta-vpn.fun:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=nl1.vanta-vpn.fun&fp=firefox&pbk=V_7lvEmAYz16yddYVgwkReznO4ka07LzhGe0nYIWeyE&sid=ad08ac69606a48d9&type=tcp&headerType=none#🇪🇸 Турбо-Заглушка 💥 5
 
-
+vless://3a08f246-48ef-403d-973e-3a590eb63a8f@nl2.vanta-vpn.fun:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=nl2.vanta-vpn.fun&fp=firefox&pbk=EnnVdRGLQ0zkeUIhwBhGBFmSOAdynwUHFrryOejvh0c&sid=c6dc67a3ad3e1bf3&type=tcp&headerType=none#🇪🇺 🔴 YouTube Без Рекламы 
+vless://3a08f246-48ef-403d-973e-3a590eb63a8f@nl2.vanta-vpn.fun:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=nl2.vanta-vpn.fun&fp=firefox&pbk=EnnVdRGLQ0zkeUIhwBhGBFmSOAdynwUHFrryOejvh0c&sid=c6dc67a3ad3e1bf3&type=tcp&headerType=none#🇪🇺 🔴 YouTube Без Рекламы 
+vless://3a08f246-48ef-403d-973e-3a590eb63a8f@nl2.vanta-vpn.fun:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=nl2.vanta-vpn.fun&fp=firefox&pbk=EnnVdRGLQ0zkeUIhwBhGBFmSOAdynwUHFrryOejvh0c&sid=c6dc67a3ad3e1bf3&type=tcp&headerType=none#🇬🇧 🔴 YouTube Без Рекламы 
+vless://3a08f246-48ef-403d-973e-3a590eb63a8f@nl2.vanta-vpn.fun:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=nl2.vanta-vpn.fun&fp=firefox&pbk=EnnVdRGLQ0zkeUIhwBhGBFmSOAdynwUHFrryOejvh0c&sid=c6dc67a3ad3e1bf3&type=tcp&headerType=none#🇬🇧 🔴 YouTube Без Рекламы 
 
 hysteria2://v091qdINXDGSRwqBl9LqXg@77.232.38.54:8443?alpn=h3&sni=se1.the-tech.studio#🇮🇹 Основные 1
 hysteria2://v091qdINXDGSRwqBl9LqXg@170.168.16.243:8443?alpn=h3&sni=se1.the-tech.studio#🇮🇹 Основные 2
