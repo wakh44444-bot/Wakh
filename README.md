@@ -21,11 +21,12 @@ happ://routing/add/eyJibG9ja2lwIjpbXSwiYmxvY2tzaXRlcyI6W10sImRpcmVjdGlwIjpbIjEwL
 
 
 
-vless://3a08f246-48ef-403d-973e-3a590eb63a8f@nl1.vanta-vpn.fun:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=nl1.vanta-vpn.fun&fp=firefox&pbk=V_7lvEmAYz16yddYVgwkReznO4ka07LzhGe0nYIWeyE&sid=ad08ac69606a48d9&type=tcp&headerType=none#🇪🇸 Турбо-Заглушка 💥 1
-vless://3a08f246-48ef-403d-973e-3a590eb63a8f@nl1.vanta-vpn.fun:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=nl1.vanta-vpn.fun&fp=firefox&pbk=V_7lvEmAYz16yddYVgwkReznO4ka07LzhGe0nYIWeyE&sid=ad08ac69606a48d9&type=tcp&headerType=none#🇪🇸 Турбо-Заглушка 💥 2
-vless://3a08f246-48ef-403d-973e-3a590eb63a8f@ionos.xvanta.online:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=ionos.xvanta.online&fp=firefox&pbk=H5OOR_5KRjgbKmvmr3JRA1POMXM8IbP15u59M56pNS4&sid=cf2aca5cb3353afc&type=tcp&headerType=none#🇪🇸 Турбо-Заглушка 💥 3
-vless://3a08f246-48ef-403d-973e-3a590eb63a8f@ionos.xvanta.online:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=ionos.xvanta.online&fp=firefox&pbk=H5OOR_5KRjgbKmvmr3JRA1POMXM8IbP15u59M56pNS4&sid=cf2aca5cb3353afc&type=tcp&headerType=none#🇪🇸 Турбо-Заглушка 💥 4
-vless://3a08f246-48ef-403d-973e-3a590eb63a8f@nl1.vanta-vpn.fun:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=nl1.vanta-vpn.fun&fp=firefox&pbk=V_7lvEmAYz16yddYVgwkReznO4ka07LzhGe0nYIWeyE&sid=ad08ac69606a48d9&type=tcp&headerType=none#🇪🇸 Турбо-Заглушка 💥 5
+vless://3a08f246-48ef-403d-973e-3a590eb63a8f@185.141.227.207:10452?encryption=none&security=tls&sni=sm.xvanta.online&alpn=http%2F1.1&fp=firefox&type=ws&host=sm.xvanta.online&path=%2Fclient%2Fmetrics%2F9111ce19cac7%2F&headers=%7B%0A%20%20%22Host%22%3A%20%22sm.xvanta.online%22%0A%7D#🇷🇺 Турбо-Заглушка 1
+vless://3a08f246-48ef-403d-973e-3a590eb63a8f@188.225.57.32:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=nl3.vanta-vpn.fun&fp=firefox&pbk=Ht9MNgG4Ue5ve4KMvVfotkwCWol_-MRwlfK1SSZZoRs&sid=8760fd968fd3ec00&type=tcp&headerType=none#🇷🇺 Турбо-Заглушка 2
+vless://3a08f246-48ef-403d-973e-3a590eb63a8f@185.141.227.207:10452?encryption=none&security=tls&sni=sm.xvanta.online&alpn=http%2F1.1&fp=firefox&type=ws&host=sm.xvanta.online&path=%2Fclient%2Fmetrics%2F9111ce19cac7%2F&headers=%7B%0A%20%20%22Host%22%3A%20%22sm.xvanta.online%22%0A%7D#🇷🇺 Турбо-Заглушка 3
+vless://3a08f246-48ef-403d-973e-3a590eb63a8f@188.225.57.32:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=nl3.vanta-vpn.fun&fp=firefox&pbk=Ht9MNgG4Ue5ve4KMvVfotkwCWol_-MRwlfK1SSZZoRs&sid=8760fd968fd3ec00&type=tcp&headerType=none#🇷🇺 Турбо-Заглушка 4
+
+
 
 vless://3a08f246-48ef-403d-973e-3a590eb63a8f@nl2.vanta-vpn.fun:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=nl2.vanta-vpn.fun&fp=firefox&pbk=EnnVdRGLQ0zkeUIhwBhGBFmSOAdynwUHFrryOejvh0c&sid=c6dc67a3ad3e1bf3&type=tcp&headerType=none#🇪🇺 🔴 YouTube Без Рекламы 
 vless://3a08f246-48ef-403d-973e-3a590eb63a8f@nl2.vanta-vpn.fun:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=nl2.vanta-vpn.fun&fp=firefox&pbk=EnnVdRGLQ0zkeUIhwBhGBFmSOAdynwUHFrryOejvh0c&sid=c6dc67a3ad3e1bf3&type=tcp&headerType=none#🇪🇺 🔴 YouTube Без Рекламы 
