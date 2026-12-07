@@ -27,21 +27,16 @@ vless://6005f2e9-d247-49f8-9ad1-97c6c43211df@torrento-new.failspace.top:443?flow
 vless://6005f2e9-d247-49f8-9ad1-97c6c43211df@torrento-new.failspace.top:443?flow=xtls-rprx-vision&encryption=none&security=tls&type=tcp&headerType=none#🇦🇷 Быстрые 🚀 | 5
 
 
-vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@188.120.226.125:32443?encryption=none&security=reality&sni=se1.the-tech.studio&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&sid=bc24914f1d0cb2d7&type=tcp&headerType=none#🇮🇹 Италия
-vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@188.120.226.125:31443?encryption=none&security=reality&sni=fi1.the-tech.studio&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&sid=bc24914f1d0cb2d7&type=tcp&headerType=none#🇰🇿 Казахстан
-vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@188.120.226.125:35443?encryption=none&security=reality&sni=us1.the-tech.studio&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&sid=bc24914f1d0cb2d7&type=tcp&headerType=none#🇵🇹 Португалия
-vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@188.120.226.125:33443?encryption=none&security=reality&sni=tr1.the-tech.studio&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&sid=bc24914f1d0cb2d7&type=tcp&headerType=none#🇸🇮 Словения
-vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@77.232.38.54:46107?encryption=none&security=reality&sni=netherlands.the-tech.studio&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&sid=bc24914f1d0cb2d7&type=tcp&headerType=none#🇷🇺 Россия
-vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@188.120.226.125:32443?encryption=none&security=reality&sni=se1.the-tech.studio&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&sid=bc24914f1d0cb2d7&type=tcp&headerType=none#🇸🇰 Словакия
-vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@188.120.226.125:31443?encryption=none&security=reality&sni=fi1.the-tech.studio&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&sid=bc24914f1d0cb2d7&type=tcp&headerType=none#🇺🇸 США
-vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@188.120.226.125:35443?encryption=none&security=reality&sni=us1.the-tech.studio&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&sid=bc24914f1d0cb2d7&type=tcp&headerType=none#🇺🇦 Украина
-vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@188.120.226.125:33443?encryption=none&security=reality&sni=tr1.the-tech.studio&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&sid=bc24914f1d0cb2d7&type=tcp&headerType=none#🇨🇦 Канада
-vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@77.232.38.54:46107?encryption=none&security=reality&sni=netherlands.the-tech.studio&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&sid=bc24914f1d0cb2d7&type=tcp&headerType=none#🇦🇹 Австрия
-vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@188.120.226.125:32443?encryption=none&security=reality&sni=se1.the-tech.studio&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&sid=bc24914f1d0cb2d7&type=tcp&headerType=none#🇬🇧 Великобритания
-vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@188.120.226.125:31443?encryption=none&security=reality&sni=fi1.the-tech.studio&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&sid=bc24914f1d0cb2d7&type=tcp&headerType=none#🇨🇭 Швейцария
-vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@188.120.226.125:35443?encryption=none&security=reality&sni=us1.the-tech.studio&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&sid=bc24914f1d0cb2d7&type=tcp&headerType=none#🇰🇷 Южная Корея
-vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@188.120.226.125:33443?encryption=none&security=reality&sni=tr1.the-tech.studio&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&sid=bc24914f1d0cb2d7&type=tcp&headerType=none#🇸🇪 Швеция
-vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@77.232.38.54:46107?encryption=none&security=reality&sni=netherlands.the-tech.studio&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&sid=bc24914f1d0cb2d7&type=tcp&headerType=none#🇲🇩 Молдова
+vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@178.130.46.16:443?security=reality&encryption=none&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&headerType=none&fp=firefox&type=tcp&sni=netherlands.the-tech.studio&sid=bc24914f1d0cb2d7#🇫🇷 Франция
+vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@178.130.46.214:443?security=reality&encryption=none&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&headerType=none&fp=firefox&type=tcp&sni=netherlands.the-tech.studio&sid=bc24914f1d0cb2d7#🇳🇱 Нидерланды
+vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@206.245.152.247:443?security=reality&encryption=none&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&headerType=none&fp=firefox&type=tcp&sni=netherlands.the-tech.studio&sid=bc24914f1d0cb2d7#🇺🇸 США
+vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@45.90.34.48:46107?security=reality&encryption=none&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&headerType=none&fp=firefox&type=tcp&sni=netherlands.the-tech.studio&sid=bc24914f1d0cb2d7#🇬🇧 Великобритания
+vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@188.120.226.125:46107?security=reality&encryption=none&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&headerType=none&fp=firefox&type=tcp&sni=netherlands.the-tech.studio&sid=bc24914f1d0cb2d7#🇩🇪 Германия
+vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@nl7.the-tech.studio:443?security=reality&encryption=none&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&headerType=none&fp=firefox&type=tcp&sni=netherlands.the-tech.studio&sid=bc24914f1d0cb2d7#🇫🇮 Финляндия
+vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@45.90.34.48:32443?security=reality&encryption=none&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&headerType=none&fp=firefox&type=tcp&sni=se1.the-tech.studio&sid=bc24914f1d0cb2d7#🇸🇪 Швеция
+vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@77.232.38.54:33443?security=reality&encryption=none&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&headerType=none&fp=firefox&type=tcp&sni=tr1.the-tech.studio&sid=bc24914f1d0cb2d7#🇵🇱 Польша
+vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@45.90.34.48:33443?security=reality&encryption=none&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&headerType=none&fp=firefox&type=tcp&sni=tr1.the-tech.studio&sid=bc24914f1d0cb2d7#🇺🇸 США
+vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@45.90.34.48:35443?security=reality&encryption=none&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&headerType=none&fp=firefox&type=tcp&sni=us1.the-tech.studio&sid=bc24914f1d0cb2d7#🇩🇪 Германия
 
 
 
