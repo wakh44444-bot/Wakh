@@ -20,11 +20,14 @@ happ://routing/add/eyJibG9ja2lwIjpbXSwiYmxvY2tzaXRlcyI6W10sImRpcmVjdGlwIjpbIjEwL
 
 
 
-vless://6005f2e9-d247-49f8-9ad1-97c6c43211df@torrento-new.failspace.top:443?flow=xtls-rprx-vision&encryption=none&security=tls&type=tcp&headerType=none#🇦🇷 Быстрые 🚀 | 1
-vless://6005f2e9-d247-49f8-9ad1-97c6c43211df@torrento-new.failspace.top:443?flow=xtls-rprx-vision&encryption=none&security=tls&type=tcp&headerType=none#🇦🇷 Быстрые 🚀 | 2
-vless://6005f2e9-d247-49f8-9ad1-97c6c43211df@torrento-new.failspace.top:443?flow=xtls-rprx-vision&encryption=none&security=tls&type=tcp&headerType=none#🇦🇷 Быстрые 🚀 | 3
-vless://6005f2e9-d247-49f8-9ad1-97c6c43211df@torrento-new.failspace.top:443?flow=xtls-rprx-vision&encryption=none&security=tls&type=tcp&headerType=none#🇦🇷 Быстрые 🚀 | 4
-vless://6005f2e9-d247-49f8-9ad1-97c6c43211df@torrento-new.failspace.top:443?flow=xtls-rprx-vision&encryption=none&security=tls&type=tcp&headerType=none#🇦🇷 Быстрые 🚀 | 5
+vless://6005f2e9-d247-49f8-9ad1-97c6c43211df@hb.imagi-nation.zip:443?type=tcp&security=tls&flow=xtls-rprx-vision&sni=hb.imagi-nation.zip&fp=firefox&alpn=h2#🇪🇺 Быстрые 1
+vless://6005f2e9-d247-49f8-9ad1-97c6c43211df@hb2.imagi-nation.zip:443?type=tcp&security=tls&flow=xtls-rprx-vision&sni=hb2.imagi-nation.zip&fp=firefox&alpn=h2#🇪🇺 Быстрые 2
+vless://6005f2e9-d247-49f8-9ad1-97c6c43211df@hb3.imagi-nation.zip:443?type=tcp&security=tls&flow=xtls-rprx-vision&sni=hb3.imagi-nation.zip&fp=firefox&alpn=h2#🇪🇺 Быстрые 3
+vless://6005f2e9-d247-49f8-9ad1-97c6c43211df@hb4.imagi-nation.zip:443?type=tcp&security=tls&flow=xtls-rprx-vision&sni=hb4.imagi-nation.zip&fp=firefox&alpn=h2#🇪🇺 Быстрые 4
+vless://6005f2e9-d247-49f8-9ad1-97c6c43211df@hb5.imagi-nation.zip:443?type=tcp&security=tls&flow=xtls-rprx-vision&sni=hb5.imagi-nation.zip&fp=firefox&alpn=h2#🇪🇺 Быстрые 5
+vless://6005f2e9-d247-49f8-9ad1-97c6c43211df@hb6.imagi-nation.zip:443?type=tcp&security=tls&flow=xtls-rprx-vision&sni=hb6.imagi-nation.zip&fp=firefox&alpn=h2#🇪🇺 Быстрые 6
+vless://6005f2e9-d247-49f8-9ad1-97c6c43211df@hb7.imagi-nation.zip:443?type=tcp&security=tls&flow=xtls-rprx-vision&sni=hb7.imagi-nation.zip&fp=firefox&alpn=h2#🇪🇺 Быстрые 7
+vless://6005f2e9-d247-49f8-9ad1-97c6c43211df@hb8.imagi-nation.zip:443?type=tcp&security=tls&flow=xtls-rprx-vision&sni=hb8.imagi-nation.zip&fp=firefox&alpn=h2#🇪🇺 Быстрые 8
 
 
 vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@178.130.46.16:443?security=reality&encryption=none&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&headerType=none&fp=firefox&type=tcp&sni=netherlands.the-tech.studio&sid=bc24914f1d0cb2d7#🇫🇷 Франция
