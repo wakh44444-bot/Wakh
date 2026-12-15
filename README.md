@@ -20,7 +20,11 @@ happ://routing/add/eyJibG9ja2lwIjpbXSwiYmxvY2tzaXRlcyI6W10sImRpcmVjdGlwIjpbIjEwL
 
 
 
-
+vless://d9a57a65-1846-40a5-bc7a-fd4d3fb97f30@nl7.the-tech.studio:443?encryption=none&security=reality&sni=netherlands.the-tech.studio&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&sid=cb5cf18580eb9de6&type=tcp&headerType=none#🇲🇪 Основные 🚀 1
+vless://d9a57a65-1846-40a5-bc7a-fd4d3fb97f30@178.130.46.16:443?encryption=none&security=reality&sni=netherlands.the-tech.studio&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&sid=cb5cf18580eb9de6&type=tcp&headerType=none#🇲🇪 Основные 🚀 2
+vless://d9a57a65-1846-40a5-bc7a-fd4d3fb97f30@178.130.46.214:443?encryption=none&security=reality&sni=netherlands.the-tech.studio&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&sid=cb5cf18580eb9de6&type=tcp&headerType=none#🇲🇪 Основные 🚀 3
+vless://d9a57a65-1846-40a5-bc7a-fd4d3fb97f30@russia.the-tech.studio:443?encryption=none&security=reality&sni=ru1.the-tech.studio&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&sid=cb5cf18580eb9de6&type=tcp&headerType=none#🇲🇪 Основные 🚀 4
+vless://d9a57a65-1846-40a5-bc7a-fd4d3fb97f30@157.22.241.131:443?encryption=none&security=reality&sni=ru1.the-tech.studio&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&sid=cb5cf18580eb9de6&type=tcp&headerType=none#🇲🇪 Основные 🚀 5
 
 vless://3b02a397-7078-4e8f-acf4-55bf5faa1a80@145.225.73.160:443?type=grpc&security=reality&serviceName=grpc&sni=dl.lumafiles.space&fp=chrome&pbk=FiuQgYIDbCD-XwIkJSRNRmzUAlxx2rhfeYgTQlE9mX4#🇲🇩 Быстрые ⚡ 1
 vless://3b02a397-7078-4e8f-acf4-55bf5faa1a80@181.215.115.225:443?type=grpc&security=reality&serviceName=grpc&sni=dl.google.com&fp=chrome&pbk=FiuQgYIDbCD-XwIkJSRNRmzUAlxx2rhfeYgTQlE9mX4#🇲🇩 Быстрые ⚡ 2
