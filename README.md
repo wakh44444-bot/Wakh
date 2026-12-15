@@ -26,17 +26,7 @@ vless://d9a57a65-1846-40a5-bc7a-fd4d3fb97f30@178.130.46.214:443?encryption=none&
 vless://d9a57a65-1846-40a5-bc7a-fd4d3fb97f30@russia.the-tech.studio:443?encryption=none&security=reality&sni=ru1.the-tech.studio&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&sid=cb5cf18580eb9de6&type=tcp&headerType=none#🇲🇪 Основные 🚀 4
 vless://d9a57a65-1846-40a5-bc7a-fd4d3fb97f30@157.22.241.131:443?encryption=none&security=reality&sni=ru1.the-tech.studio&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&sid=cb5cf18580eb9de6&type=tcp&headerType=none#🇲🇪 Основные 🚀 5
 
-vless://3b02a397-7078-4e8f-acf4-55bf5faa1a80@145.225.73.160:443?type=grpc&security=reality&serviceName=grpc&sni=dl.lumafiles.space&fp=chrome&pbk=FiuQgYIDbCD-XwIkJSRNRmzUAlxx2rhfeYgTQlE9mX4#🇲🇩 Быстрые ⚡ 1
-vless://3b02a397-7078-4e8f-acf4-55bf5faa1a80@181.215.115.225:443?type=grpc&security=reality&serviceName=grpc&sni=dl.google.com&fp=chrome&pbk=FiuQgYIDbCD-XwIkJSRNRmzUAlxx2rhfeYgTQlE9mX4#🇲🇩 Быстрые ⚡ 2
-vless://3b02a397-7078-4e8f-acf4-55bf5faa1a80@201.8.80.238:443?type=grpc&security=reality&serviceName=grpc&sni=ro.ordering-flowers.ru&fp=chrome&pbk=m3AebhLVu7CpUISzOZd7IALwGgT1TUlPYKtlzPezVTc#🇲🇩 Быстрые ⚡ 3
-vless://3b02a397-7078-4e8f-acf4-55bf5faa1a80@150.241.68.189:443?type=grpc&security=reality&serviceName=grpc&sni=video.lumafiles.space&fp=chrome&pbk=q1sKTD-ADAp49kSIviG6QlKnhtvArejJPRowtbd_O28#🇲🇩 Быстрые ⚡ 4
-vless://3b02a397-7078-4e8f-acf4-55bf5faa1a80@176.112.153.195:443?type=grpc&security=reality&serviceName=grpc&sni=download.pepelend.online&fp=chrome&pbk=FiuQgYIDbCD-XwIkJSRNRmzUAlxx2rhfeYgTQlE9mX4#🇲🇩 Быстрые ⚡ 5
-vless://3b02a397-7078-4e8f-acf4-55bf5faa1a80@176.112.155.113:443?type=grpc&security=reality&serviceName=grpc&sni=cdn.pikofiles.lat&fp=chrome&pbk=FiuQgYIDbCD-XwIkJSRNRmzUAlxx2rhfeYgTQlE9mX4#🇲🇩 Быстрые ⚡ 6
-vless://3b02a397-7078-4e8f-acf4-55bf5faa1a80@156.9.116.8:443?type=grpc&security=reality&serviceName=grpc&sni=cdn.modkit.site&fp=chrome&pbk=FiuQgYIDbCD-XwIkJSRNRmzUAlxx2rhfeYgTQlE9mX4#🇲🇩 Быстрые ⚡ 7
-vless://3b02a397-7078-4e8f-acf4-55bf5faa1a80@93.189.89.232:443?type=grpc&security=reality&serviceName=grpc&sni=dl.klairo.cfd&fp=chrome&pbk=FiuQgYIDbCD-XwIkJSRNRmzUAlxx2rhfeYgTQlE9mX4#🇲🇩 Быстрые ⚡ 8
-vless://3b02a397-7078-4e8f-acf4-55bf5faa1a80@153.52.117.161:443?type=grpc&security=reality&serviceName=grpc&sni=server.lumafiles.space&fp=chrome&pbk=FiuQgYIDbCD-XwIkJSRNRmzUAlxx2rhfeYgTQlE9mX4#🇲🇩 Быстрые ⚡ 9
-vless://3b02a397-7078-4e8f-acf4-55bf5faa1a80@45.12.70.28:443?type=grpc&security=reality&serviceName=grpc&sni=mirror.pikofiles.lat&fp=chrome&pbk=FiuQgYIDbCD-XwIkJSRNRmzUAlxx2rhfeYgTQlE9mX4#🇲🇩 Быстрые ⚡ 10
-vless://3b02a397-7078-4e8f-acf4-55bf5faa1a80@144.225.147.6:443?type=grpc&security=reality&serviceName=grpc&sni=dl.modkit.site&fp=chrome&pbk=FiuQgYIDbCD-XwIkJSRNRmzUAlxx2rhfeYgTQlE9mX4#🇲🇩 Быстрые ⚡ 11
+
 
 vless://f436226e-7900-48f2-9ecf-7b8ffa4c26e7@de01.kknetpan.pro:8443?mode=gun&security=tls&alpn=h2&encryption=none&fp=chrome&type=grpc&serviceName=vlgrpc&sni=testkknegr.online#🇵🇱 Польша
 vless://f436226e-7900-48f2-9ecf-7b8ffa4c26e7@nl01.kknetpan.pro:8443?mode=gun&security=tls&alpn=h2&encryption=none&fp=chrome&type=grpc&serviceName=vlgrpc&sni=kk-e68732.testkknegr.online#🇫🇷 Франция
