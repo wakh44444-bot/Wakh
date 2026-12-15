@@ -39,6 +39,10 @@ vless://3b02a397-7078-4e8f-acf4-55bf5faa1a80@45.12.70.28:443?type=grpc&security=
 vless://3b02a397-7078-4e8f-acf4-55bf5faa1a80@144.225.147.6:443?type=grpc&security=reality&serviceName=grpc&sni=dl.modkit.site&fp=chrome&pbk=FiuQgYIDbCD-XwIkJSRNRmzUAlxx2rhfeYgTQlE9mX4#🇺🇸 Соединенные Штаты
 
 
+vless://7b78b694-c5cf-4ac2-8bc2-cedf05ba68a7@resurrected.warriorofblacksun.run:443?encryption=none&security=reality&sni=resurrected.warriorofblacksun.run&fp=chrome&pbk=Ww_HS9_n7ob3uESSXtbU23EPM-BOJ5ZYLp-RFB0L0SY&type=grpc&serviceName=xyz&mode=gun#🇪🇺 YouTube Без рекламы 1
+vless://7b78b694-c5cf-4ac2-8bc2-cedf05ba68a7@resurrected.warriorofblacksun.run:443?encryption=none&security=reality&sni=resurrected.warriorofblacksun.run&fp=chrome&pbk=Ww_HS9_n7ob3uESSXtbU23EPM-BOJ5ZYLp-RFB0L0SY&type=grpc&serviceName=xyz&mode=gun#🇪🇺 YouTube Без рекламы 2
+vless://7b78b694-c5cf-4ac2-8bc2-cedf05ba68a7@resurrected.warriorofblacksun.run:443?encryption=none&security=reality&sni=resurrected.warriorofblacksun.run&fp=chrome&pbk=Ww_HS9_n7ob3uESSXtbU23EPM-BOJ5ZYLp-RFB0L0SY&type=grpc&serviceName=xyz&mode=gun#🇪🇺 YouTube Без рекламы 3
+
 vless://d9a57a65-1846-40a5-bc7a-fd4d3fb97f30@nl7.the-tech.studio:443?encryption=none&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&security=reality&sid=529f6d94d0fe7918&sni=netherlands.the-tech.studio&type=tcp#🇸🇪 Швеция
 vless://d9a57a65-1846-40a5-bc7a-fd4d3fb97f30@45.90.34.48:17443?encryption=none&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&security=reality&sid=529f6d94d0fe7918&sni=netherlands.the-tech.studio&type=tcp#🇮🇪 Ирландия
 vless://d9a57a65-1846-40a5-bc7a-fd4d3fb97f30@178.130.46.16:443?encryption=none&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&security=reality&sid=529f6d94d0fe7918&sni=netherlands.the-tech.studio&type=tcp#🇳🇴 Норвегия
