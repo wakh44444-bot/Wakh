@@ -20,7 +20,10 @@ happ://routing/add/eyJibG9ja2lwIjpbXSwiYmxvY2tzaXRlcyI6W10sImRpcmVjdGlwIjpbIjEwL
 
 
 
-
+vless://7b78b694-c5cf-4ac2-8bc2-cedf05ba68a7@resurrected.warriorofblacksun.run:443?encryption=none&security=reality&sni=resurrected.warriorofblacksun.run&fp=chrome&pbk=Ww_HS9_n7ob3uESSXtbU23EPM-BOJ5ZYLp-RFB0L0SY&type=grpc&serviceName=xyz&mode=gun#🇦🇷 Турбо-Заглушка 1
+vless://7b78b694-c5cf-4ac2-8bc2-cedf05ba68a7@resurrected.warriorofblacksun.run:443?encryption=none&security=reality&sni=resurrected.warriorofblacksun.run&fp=chrome&pbk=Ww_HS9_n7ob3uESSXtbU23EPM-BOJ5ZYLp-RFB0L0SY&type=grpc&serviceName=xyz&mode=gun#🇦🇷 Турбо-Заглушка 2
+vless://7b78b694-c5cf-4ac2-8bc2-cedf05ba68a7@resurrected.warriorofblacksun.run:443?encryption=none&security=reality&sni=resurrected.warriorofblacksun.run&fp=chrome&pbk=Ww_HS9_n7ob3uESSXtbU23EPM-BOJ5ZYLp-RFB0L0SY&type=grpc&serviceName=xyz&mode=gun#🇦🇷 Турбо-Заглушка 3
+vless://7b78b694-c5cf-4ac2-8bc2-cedf05ba68a7@resurrected.warriorofblacksun.run:443?encryption=none&security=reality&sni=resurrected.warriorofblacksun.run&fp=chrome&pbk=Ww_HS9_n7ob3uESSXtbU23EPM-BOJ5ZYLp-RFB0L0SY&type=grpc&serviceName=xyz&mode=gun#🇦🇷 Турбо-Заглушка 4
 
 
 vless://3b02a397-7078-4e8f-acf4-55bf5faa1a80@145.225.73.160:443?type=grpc&security=reality&serviceName=grpc&sni=dl.lumafiles.space&fp=chrome&pbk=FiuQgYIDbCD-XwIkJSRNRmzUAlxx2rhfeYgTQlE9mX4#🇩🇰 Дания
