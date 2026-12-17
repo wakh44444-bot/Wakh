@@ -26,7 +26,11 @@ vless://d9a57a65-1846-40a5-bc7a-fd4d3fb97f30@178.130.46.214:443?encryption=none&
 vless://d9a57a65-1846-40a5-bc7a-fd4d3fb97f30@russia.the-tech.studio:443?encryption=none&security=reality&sni=ru1.the-tech.studio&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&sid=cb5cf18580eb9de6&type=tcp&headerType=none#🇲🇪 Основные 🚀 4
 vless://d9a57a65-1846-40a5-bc7a-fd4d3fb97f30@157.22.241.131:443?encryption=none&security=reality&sni=ru1.the-tech.studio&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&sid=cb5cf18580eb9de6&type=tcp&headerType=none#🇲🇪 Основные 🚀 5
 
+vless://1ef0ca5b-861d-4dbe-8553-85a1ae6a8abd@creat0r.rullerofthework.tattoo:2053?flow=xtls-rprx-vision&encryption=none&security=reality&sni=creat0r.rullerofthework.tattoo&fp=firefox&pbk=372lhUM0WJWBCShaAu0u3JGvIqCWGvBRRXQyjsAHt0Q&sid=685ffe8ade96f0b2&spx=%2F&type=tcp&headerType=none#🇩🇪 Gemini 1
+vless://b8b815c3-5125-4d32-912f-ab5336f508cd@creat0r.rullerofthework.tattoo:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=creat0r.rullerofthework.tattoo&fp=firefox&pbk=W-zf_ncm9sYALF5EqvUsxqTkYGdAw-tQczT2SqwVMGE&sid=ff776ff77be48b88&spx=%2F&type=tcp&headerType=none#🇩🇪 Gemini 2
 
+vless://b8b815c3-5125-4d32-912f-ab5336f508cd@ke5ha.nat0nenkogo.pics:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=ke5ha.nat0nenkogo.pics&fp=firefox&pbk=kcjO6N6DWp4H5Ro-NE1rG-a_zqxREjmCEmmYjx30DGs&sid=797910643925fb2b&spx=%2F&type=tcp&headerType=none#🇪🇸 YouTube без рекламы 1
+vless://b8b815c3-5125-4d32-912f-ab5336f508cd@212.233.121.237:8459?flow=xtls-rprx-vision&encryption=none&security=reality&sni=terzatelya.rullerofthework.tattoo&fp=qq&pbk=FHz8UphJsAywB1sIO6G1zEsSyxhkWifNN364wJE6bQU&sid=79b420e34e67b356&spx=%2F&type=tcp&headerType=none#🇪🇸 YouTube без рекламы 2
 
 vless://2d7c61e4-a197-4108-87f8-866205d2bc43@d3c3bdt.de38.lindqvist.icu:443?encryption=none&security=reality&sni=d3c3bdt.de38.lindqvist.icu&fp=firefox&pbk=OtP0U-z9Pa8Df-wv-ssTr_kL3w47DZmGvxJvM3EPgkg&sid=9c2e0554927f104f&spx=%2F&type=tcp#🇹🇷 Быстрые 1
 vless://2d7c61e4-a197-4108-87f8-866205d2bc43@e62810g.de38.lindqvist.icu:443?encryption=none&security=reality&sni=e62810g.de38.lindqvist.icu&fp=firefox&pbk=G_avFOulv6coaS7JSnRksQQrHtNPQfy_UccVvZTiPm0&sid=f630e6cd677c0acc&spx=%2F&type=grpc&serviceName=f96e79dee0d2&mode=gun#🇹🇷 Быстрые 2
