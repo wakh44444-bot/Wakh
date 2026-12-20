@@ -73,7 +73,8 @@ vless://2d7c61e4-a197-4108-87f8-866205d2bc43@136.234.21.165:60943?encryption=non
 vless://2d7c61e4-a197-4108-87f8-866205d2bc43@136.234.21.165:60943?encryption=none&security=reality&sni=5f3c83g.pl14.hopnode.icu&fp=firefox&pbk=ZUG7UYVNvrsxI4szeAUKOiMUoRuzijXnH5nJ_21QmmI&sid=b1f3c52ec06c575a&spx=%2F&type=grpc&mode=gun&authority=&serviceName=a3f57891e6a5#🇪🇺 Быстрые ⚡ 44
 vless://2d7c61e4-a197-4108-87f8-866205d2bc43@136.234.21.165:60943?encryption=none&security=reality&sni=cc74a7x.pl14.hopnode.icu&fp=firefox&pbk=sLvv7hDWYAukucL0Yi3xfIOxy6soTbHnqN69pXwkNlk&sid=1cd0297ec7670866&spx=%2F&type=xhttp&mode=auto&host=cc74a7x.pl14.hopnode.icu&path=%2F54cfbde32d13#🇪🇺 Быстрые ⚡ 45
 
-
+hysteria2://f436226e-7900-48f2-9ecf-7b8ffa4c26e7@50.7.91.34:8443?security=tls&fm=%7B%7D&sni=testkknegr.online#%F0%9F%87%A9%F0%9F%87%AA%20%D0%94%D0%9B%D0%AF%20%F0%9F%8E%AE
+hysteria2://f436226e-7900-48f2-9ecf-7b8ffa4c26e7@85.209.129.181:443?security=tls&fm=%7B%7D&sni=kk-1f4847.testkknegr.online#%F0%9F%87%AB%F0%9F%87%AE%20%D0%94%D0%9B%D0%AF%20%F0%9F%8E%AE
 
 vless://f436226e-7900-48f2-9ecf-7b8ffa4c26e7@de01.kknetpan.pro:8443?mode=gun&security=tls&alpn=h2&encryption=none&fp=chrome&type=grpc&serviceName=vlgrpc&sni=testkknegr.online#🇵🇹 Португалия
 vless://f436226e-7900-48f2-9ecf-7b8ffa4c26e7@nl01.kknetpan.pro:8443?mode=gun&security=tls&alpn=h2&encryption=none&fp=chrome&type=grpc&serviceName=vlgrpc&sni=kk-e68732.testkknegr.online#🇹🇭 Таиланд
