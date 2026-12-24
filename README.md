@@ -25,35 +25,25 @@ happ://routing/add/eyJibG9ja2lwIjpbXSwiYmxvY2tzaXRlcyI6W10sImRpcmVjdGlwIjpbIjEwL
 
 
 
-vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@nl4.the-tech.studio:443?encryption=none&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&security=reality&sid=cb5cf18580eb9de6&sni=netherlands.the-tech.studio&type=tcp#🇻🇳 Вьетнам
-vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@77.232.38.54:46107?encryption=none&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&security=reality&sid=cb5cf18580eb9de6&sni=netherlands.the-tech.studio&type=tcp#🇵🇹 Португалия
-vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@45.90.34.48:46107?encryption=none&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&security=reality&sid=cb5cf18580eb9de6&sni=netherlands.the-tech.studio&type=tcp#🇬🇪 Грузия
-vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@178.130.46.214:443?encryption=none&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&security=reality&sid=cb5cf18580eb9de6&sni=netherlands.the-tech.studio&type=tcp#🇪🇸 Испания
-vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@188.120.226.125:17443?encryption=none&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&security=reality&sid=cb5cf18580eb9de6&sni=netherlands.the-tech.studio&type=tcp#🇨🇦 Канада
-vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@45.90.34.48:17443?encryption=none&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&security=reality&sid=cb5cf18580eb9de6&sni=netherlands.the-tech.studio&type=tcp#🇿🇦 ЮАР
-vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@178.130.46.16:443?encryption=none&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&security=reality&sid=cb5cf18580eb9de6&sni=netherlands.the-tech.studio&type=tcp#🇬🇷 Греция
-vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@188.120.226.125:46107?encryption=none&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&security=reality&sid=cb5cf18580eb9de6&sni=netherlands.the-tech.studio&type=tcp#🇦🇲 Армения
-vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@nl7.the-tech.studio:443?encryption=none&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&security=reality&sid=cb5cf18580eb9de6&sni=netherlands.the-tech.studio&type=tcp#🇧🇬 Болгария
-vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@188.120.226.125:31252?encryption=none&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&security=reality&sid=cb5cf18580eb9de6&sni=avito.ru&type=tcp#🇲🇩 Молдова
-vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@188.120.226.125:31251?encryption=none&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&security=reality&sid=cb5cf18580eb9de6&sni=avito.ru&type=tcp#🇨🇳 Китай
-vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@77.232.38.54:31251?encryption=none&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&security=reality&sid=cb5cf18580eb9de6&sni=avito.ru&type=tcp#🇦🇹 Австрия
-vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@45.90.34.48:31252?encryption=none&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&security=reality&sid=cb5cf18580eb9de6&sni=avito.ru&type=tcp#🇨🇿 Чехия
-vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@77.232.38.54:31252?encryption=none&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&security=reality&sid=cb5cf18580eb9de6&sni=avito.ru&type=tcp#🇧🇾 Беларусь
-vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@45.90.34.48:31251?encryption=none&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&security=reality&sid=cb5cf18580eb9de6&sni=avito.ru&type=tcp#🇳🇴 Норвегия
-vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@fi-vless-entry.the-tech.studio:31443?encryption=none&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&security=reality&sid=cb5cf18580eb9de6&sni=fi1.the-tech.studio&type=tcp#🇪🇪 Эстония
-vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@188.120.226.125:31443?encryption=none&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&security=reality&sid=cb5cf18580eb9de6&sni=fi1.the-tech.studio&type=tcp#🇹🇭 Таиланд
-vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@77.232.38.54:31443?encryption=none&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&security=reality&sid=cb5cf18580eb9de6&sni=fi1.the-tech.studio&type=tcp#🇳🇿 Новая Зеландия
-vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@185.75.135.169:443?encryption=none&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&security=reality&sid=cb5cf18580eb9de6&sni=fi1.the-tech.studio&type=tcp#🇸🇪 Швеция
-vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@45.90.34.48:31443?encryption=none&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&security=reality&sid=cb5cf18580eb9de6&sni=fi1.the-tech.studio&type=tcp#🇦🇿 Азербайджан
-vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@157.22.241.131:443?encryption=none&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&security=reality&sid=cb5cf18580eb9de6&sni=ru1.the-tech.studio&type=tcp#🇦🇺 Австралия
-vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@russia.the-tech.studio:443?encryption=none&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&security=reality&sid=cb5cf18580eb9de6&sni=ru1.the-tech.studio&type=tcp#🇮🇩 Индонезия
-vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@45.90.34.48:34443?encryption=none&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&security=reality&sid=cb5cf18580eb9de6&sni=ru1.the-tech.studio&type=tcp#🇸🇮 Словения
-vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@188.120.226.125:34443?encryption=none&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&security=reality&sid=cb5cf18580eb9de6&sni=ru1.the-tech.studio&type=tcp#🇭🇺 Венгрия
-vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@tr-vless-entry.the-tech.studio:33443?encryption=none&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&security=reality&sid=cb5cf18580eb9de6&sni=tr1.the-tech.studio&type=tcp#🇹🇷 Турция
-vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@188.120.226.125:33443?encryption=none&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&security=reality&sid=cb5cf18580eb9de6&sni=tr1.the-tech.studio&type=tcp#🇭🇰 Гонконг
-vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@45.90.34.48:35443?encryption=none&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&security=reality&sid=cb5cf18580eb9de6&sni=us1.the-tech.studio&type=tcp#🇩🇪 Германия
-vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@188.120.226.125:35443?encryption=none&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&security=reality&sid=cb5cf18580eb9de6&sni=us1.the-tech.studio&type=tcp#🇧🇪 Бельгия
-vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@77.232.38.54:35443?encryption=none&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&security=reality&sid=cb5cf18580eb9de6&sni=us1.the-tech.studio&type=tcp#🇮🇳 Индия
+vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@nl4.the-tech.studio:443?encryption=none&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&security=reality&sid=bc24914f1d0cb2d7&sni=netherlands.the-tech.studio&type=tcp#🇺🇿 Узбекистан
+vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@188.120.226.125:46107?encryption=none&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&security=reality&sid=bc24914f1d0cb2d7&sni=netherlands.the-tech.studio&type=tcp#🇸🇬 Сингапур
+vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@178.130.46.214:443?encryption=none&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&security=reality&sid=bc24914f1d0cb2d7&sni=netherlands.the-tech.studio&type=tcp#🇨🇿 Чехия
+vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@188.120.226.125:17443?encryption=none&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&security=reality&sid=bc24914f1d0cb2d7&sni=netherlands.the-tech.studio&type=tcp#🇲🇽 Мексика
+vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@178.130.46.16:443?encryption=none&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&security=reality&sid=bc24914f1d0cb2d7&sni=netherlands.the-tech.studio&type=tcp#🇮🇪 Ирландия
+vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@170.168.16.243:46107?encryption=none&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&security=reality&sid=bc24914f1d0cb2d7&sni=netherlands.the-tech.studio&type=tcp#🇳🇱 Нидерланды
+vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@nl7.the-tech.studio:443?encryption=none&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&security=reality&sid=bc24914f1d0cb2d7&sni=netherlands.the-tech.studio&type=tcp#🇵🇱 Польша
+vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@170.168.16.243:31252?encryption=none&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&security=reality&sid=bc24914f1d0cb2d7&sni=avito.ru&type=tcp#🇰🇿 Казахстан
+vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@188.120.226.125:31252?encryption=none&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&security=reality&sid=bc24914f1d0cb2d7&sni=avito.ru&type=tcp#🇪🇪 Эстония
+vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@188.120.226.125:31443?encryption=none&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&security=reality&sid=bc24914f1d0cb2d7&sni=fi1.the-tech.studio&type=tcp#🇱🇺 Люксембург
+vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@185.75.135.169:443?encryption=none&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&security=reality&sid=bc24914f1d0cb2d7&sni=fi1.the-tech.studio&type=tcp#🇵🇹 Португалия
+vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@188.120.226.125:32443?encryption=none&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&security=reality&sid=bc24914f1d0cb2d7&sni=se1.the-tech.studio&type=tcp#🇨🇱 Чили
+vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@157.22.241.131:443?encryption=none&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&security=reality&sid=bc24914f1d0cb2d7&sni=ru1.the-tech.studio&type=tcp#🇭🇷 Хорватия
+vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@russia.the-tech.studio:443?encryption=none&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&security=reality&sid=bc24914f1d0cb2d7&sni=ru1.the-tech.studio&type=tcp#🇻🇳 Вьетнам
+vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@170.168.16.243:34443?encryption=none&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&security=reality&sid=bc24914f1d0cb2d7&sni=ru1.the-tech.studio&type=tcp#🇲🇾 Малайзия
+vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@188.120.226.125:34443?encryption=none&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&security=reality&sid=bc24914f1d0cb2d7&sni=ru1.the-tech.studio&type=tcp#🇬🇷 Греция
+vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@188.120.226.125:33443?encryption=none&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&security=reality&sid=bc24914f1d0cb2d7&sni=tr1.the-tech.studio&type=tcp#🇮🇸 Исландия
+vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@45.90.34.48:35443?encryption=none&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&security=reality&sid=bc24914f1d0cb2d7&sni=us1.the-tech.studio&type=tcp#🇹🇷 Турция
+vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@188.120.226.125:35443?encryption=none&fp=firefox&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&security=reality&sid=bc24914f1d0cb2d7&sni=us1.the-tech.studio&type=tcp#🇯🇵 Япония
 
 
 
