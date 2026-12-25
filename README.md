@@ -20,15 +20,7 @@ happ://routing/add/eyJibG9ja2lwIjpbXSwiYmxvY2tzaXRlcyI6W10sImRpcmVjdGlwIjpbIjEwL
 
 
 
-vless://4e291c34-0645-4d87-bcd5-65e87a3c9e66@48.102.40.143:18532?security=reality&encryption=none&pbk=eXR8eEAP3exggwW7iGohMiYl9BAMXxQOQ8BpodCXBDI&headerType=none&fp=chrome&spx=%2F718bc5f64b37b02&type=tcp&sni=www.cloudflare.com&sid=9503#🇳🇱 Основные ⚡ 1
-vless://4e291c34-0645-4d87-bcd5-65e87a3c9e66@48.102.40.143:41673?security=reality&encryption=none&pbk=GHdRAhIoFSiIHzV-1xLqoYQ3CGPUj52pbj-RAtDIekY&headerType=none&fp=chrome&spx=%2F9c091d18e2323af&type=tcp&sni=www.cloudflare.com&sid=aa36f237739534#🇳🇱 Основные ⚡ 2
-vless://4e291c34-0645-4d87-bcd5-65e87a3c9e66@48.102.40.143:48982?security=reality&encryption=none&pbk=6VW_tjPC2Z38sKKmxPOpbqeXUdZEL3OOe_0dOxGtm28&headerType=none&fp=chrome&spx=%2Fbdb7009dc9842be&type=tcp&sni=www.cloudflare.com&sid=ed2096759b46#🇳🇱 Основные ⚡ 3
-vless://4e291c34-0645-4d87-bcd5-65e87a3c9e66@48.102.40.143:13496?security=reality&encryption=none&pbk=x1HbToy2KZgDNNJVgQZcPue_pOMYbDAwsbzzugHisyU&headerType=none&fp=chrome&spx=%2Fe563913b952292d&type=tcp&sni=www.cloudflare.com&sid=ca#🇳🇱 Основные ⚡ 4
-vless://4e291c34-0645-4d87-bcd5-65e87a3c9e66@48.102.40.143:39233?security=reality&encryption=none&pbk=-8QwkosEJNNT1zbVJde2uLd7Bn6LJSMt0zv9o9ek-QU&headerType=none&fp=chrome&spx=%2Fe91de94a772c20c&type=tcp&sni=www.cloudflare.com&sid=86f2f0#🇳🇱 Основные ⚡ 5
-vless://4e291c34-0645-4d87-bcd5-65e87a3c9e66@48.102.40.143:58428?security=reality&encryption=none&pbk=wZh5ciSgudDzMEWPu9ekKjQnLUl8KFeSWksVHeosLzc&headerType=none&fp=chrome&spx=%2Fe37949c33ea01d3&type=tcp&sni=www.cloudflare.com&sid=8a1d0ab983da#🇳🇱 Основные ⚡ 6
-vless://4e291c34-0645-4d87-bcd5-65e87a3c9e66@48.102.40.143:31098?security=reality&encryption=none&pbk=QeB07M9qbX_piLjctifKpSAqxS14U8SKxaNW9jCZylw&headerType=none&fp=chrome&spx=%2Ff478c8d059d8d7f&type=tcp&sni=www.cloudflare.com&sid=b7464874#🇳🇱 Основные ⚡ 7
-vless://4e291c34-0645-4d87-bcd5-65e87a3c9e66@48.102.40.143:49866?security=reality&encryption=none&pbk=F9_5qGCaryNyHGR8oIquAg3uak67BoLiGWetuWoHCEo&headerType=none&fp=chrome&spx=%2F35650fb7258b37d&type=tcp&sni=www.cloudflare.com&sid=5939e2e7818891#🇳🇱 Основные ⚡ 8
-vless://4e291c34-0645-4d87-bcd5-65e87a3c9e66@48.102.40.143:35947?security=reality&encryption=none&pbk=l4cAcRonDBsZYKfKpJ4Th5ixqtzfWoO-P7zqg05HaQ0&headerType=none&fp=chrome&spx=%2F9547e5515580742&type=tcp&sni=www.cloudflare.com&sid=19bec2e3#🇳🇱 Основные ⚡ 9
+
 
 
 vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@170.168.16.243:46107?security=reality&encryption=none&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&headerType=none&fp=firefox&type=tcp&sni=netherlands.the-tech.studio&sid=bc24914f1d0cb2d7#🇷🇺 Россия
