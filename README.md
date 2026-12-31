@@ -109,8 +109,12 @@ vless://8990c6a8-2159-4544-8a9d-b0b47640bb8b@636c69x.fi9.mirabelt.icu:443?mode=a
 
 
 
-hysteria2://f436226e-7900-48f2-9ecf-7b8ffa4c26e7@50.7.91.34:8443?security=tls&fm=%7B%7D&sni=testkknegr.online#%F0%9F%87%A9%F0%9F%87%AA%20%D0%94%D0%9B%D0%AF%20%F0%9F%8E%AE
-hysteria2://f436226e-7900-48f2-9ecf-7b8ffa4c26e7@85.209.129.181:443?security=tls&fm=%7B%7D&sni=kk-1f4847.testkknegr.online#%F0%9F%87%AB%F0%9F%87%AE%20%D0%94%D0%9B%D0%AF%20%F0%9F%8E%AE
+hysteria2://f436226e-7900-48f2-9ecf-7b8ffa4c26e7@de01.kknetpan.pro:8443?alpn=h3&sni=testkknegr.online#%F0%9F%87%A9%F0%9F%87%AA%20%D0%94%D0%9B%D0%AF%20%F0%9F%8E%AE
+hysteria2://f436226e-7900-48f2-9ecf-7b8ffa4c26e7@fi01.kknetpan.pro:443?alpn=h3&sni=kk-1f4847.testkknegr.online#%F0%9F%87%AB%F0%9F%87%AE%20%D0%94%D0%9B%D0%AF%20%F0%9F%8E%AE
+
+
+
+
 
 vless://f436226e-7900-48f2-9ecf-7b8ffa4c26e7@de01.kknetpan.pro:8443?mode=gun&security=tls&alpn=h2&encryption=none&fp=chrome&type=grpc&serviceName=vlgrpc&sni=testkknegr.online#🇵🇹 Португалия
 vless://f436226e-7900-48f2-9ecf-7b8ffa4c26e7@nl01.kknetpan.pro:8443?mode=gun&security=tls&alpn=h2&encryption=none&fp=chrome&type=grpc&serviceName=vlgrpc&sni=kk-e68732.testkknegr.online#🇹🇭 Таиланд
