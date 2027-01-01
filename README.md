@@ -39,37 +39,7 @@ vless://3d0578ca-c3ef-4c72-b14a-eebabeb81e32@e96139x.pl12.velloran.shop:443?type
 
 
 
-hysteria2://bmMCW2OJrhLitXcwDHXyQQ@fi1.the-tech.studio:2087?alpn=h3&sni=fi1.the-tech.studio#🇫🇮 Резерв 🔗 1
-hysteria2://bmMCW2OJrhLitXcwDHXyQQ@77.232.38.54:443?alpn=h3&sni=fi1.the-tech.studio#🇫🇮 Резерв 🔗 2
-hysteria2://bmMCW2OJrhLitXcwDHXyQQ@170.168.16.243:443?alpn=h3&sni=fi1.the-tech.studio#🇫🇮 Резерв 🔗 3
-hysteria2://bmMCW2OJrhLitXcwDHXyQQ@188.120.226.125:31252?alpn=h3&sni=tp245-de04.the-tech.studio#🇫🇮 Резерв 🔗 4
-hysteria2://bmMCW2OJrhLitXcwDHXyQQ@78.140.241.190:19443?alpn=h3&sni=se1.the-tech.studio#🇫🇮 Резерв 🔗 5
-hysteria2://bmMCW2OJrhLitXcwDHXyQQ@77.232.38.54:31255?alpn=h3&sni=tp245-de05.the-tech.studio#🇫🇮 Резерв 🔗 6
-hysteria2://bmMCW2OJrhLitXcwDHXyQQ@170.168.16.243:46107?alpn=h3&sni=nl7.the-tech.studio#🇫🇮 Резерв 🔗 7
-hysteria2://bmMCW2OJrhLitXcwDHXyQQ@77.232.38.54:17443?alpn=h3&sni=netherlands.the-tech.studio#🇫🇮 Резерв 🔗 8
-hysteria2://bmMCW2OJrhLitXcwDHXyQQ@77.232.38.54:46107?alpn=h3&sni=nl7.the-tech.studio#🇫🇮 Резерв 🔗 9
-hysteria2://bmMCW2OJrhLitXcwDHXyQQ@188.120.226.125:31255?alpn=h3&sni=tp245-de05.the-tech.studio#🇫🇮 Резерв 🔗 10
-hysteria2://bmMCW2OJrhLitXcwDHXyQQ@178.130.46.16:2087?alpn=h3&sni=netherlands.the-tech.studio#🇫🇮 Резерв 🔗 11
-hysteria2://bmMCW2OJrhLitXcwDHXyQQ@77.232.38.54:31252?alpn=h3&sni=tp245-de04.the-tech.studio#🇫🇮 Резерв 🔗 12
-hysteria2://bmMCW2OJrhLitXcwDHXyQQ@188.120.226.125:443?alpn=h3&sni=fi1.the-tech.studio#🇫🇮 Резерв 🔗 13
-hysteria2://bmMCW2OJrhLitXcwDHXyQQ@188.120.226.125:46107?alpn=h3&sni=nl7.the-tech.studio#🇫🇮 Резерв 🔗 14
-hysteria2://bmMCW2OJrhLitXcwDHXyQQ@188.120.226.125:17443?alpn=h3&sni=netherlands.the-tech.studio#🇫🇮 Резерв 🔗 15
-hysteria2://bmMCW2OJrhLitXcwDHXyQQ@170.168.16.243:19443?alpn=h3&sni=se1.the-tech.studio#🇫🇮 Резерв 🔗 16
-hysteria2://bmMCW2OJrhLitXcwDHXyQQ@78.140.241.190:17443?alpn=h3&sni=netherlands.the-tech.studio#🇫🇮 Резерв 🔗 17
-hysteria2://bmMCW2OJrhLitXcwDHXyQQ@178.130.46.214:2087?alpn=h3&sni=nl7.the-tech.studio#🇫🇮 Резерв 🔗 18
-hysteria2://bmMCW2OJrhLitXcwDHXyQQ@78.140.241.190:46107?alpn=h3&sni=nl7.the-tech.studio#🇫🇮 Резерв 🔗 19
-hysteria2://bmMCW2OJrhLitXcwDHXyQQ@188.120.226.125:19443?alpn=h3&sni=se1.the-tech.studio#🇫🇮 Резерв 🔗 20
-hysteria2://bmMCW2OJrhLitXcwDHXyQQ@77.232.38.54:11443?alpn=h3&sni=tr1.the-tech.studio#🇫🇮 Резерв 🔗 21
-hysteria2://bmMCW2OJrhLitXcwDHXyQQ@77.232.38.54:19443?alpn=h3&sni=se1.the-tech.studio#🇫🇮 Резерв 🔗 22
-hysteria2://bmMCW2OJrhLitXcwDHXyQQ@46.42.137.5:17443?alpn=h3&sni=netherlands.the-tech.studio#🇫🇮 Резерв 🔗 23
-hysteria2://bmMCW2OJrhLitXcwDHXyQQ@77.232.38.54:10443?alpn=h3&sni=us1.the-tech.studio#🇫🇮 Резерв 🔗 24
-hysteria2://bmMCW2OJrhLitXcwDHXyQQ@188.120.226.125:10443?alpn=h3&sni=us1.the-tech.studio#🇫🇮 Резерв 🔗 25
-hysteria2://bmMCW2OJrhLitXcwDHXyQQ@78.140.241.190:10443?alpn=h3&sni=us1.the-tech.studio#🇫🇮 Резерв 🔗 26
-hysteria2://bmMCW2OJrhLitXcwDHXyQQ@46.42.137.5:46107?alpn=h3&sni=nl7.the-tech.studio#🇫🇮 Резерв 🔗 27
-hysteria2://bmMCW2OJrhLitXcwDHXyQQ@46.42.137.5:10443?alpn=h3&sni=us1.the-tech.studio#🇫🇮 Резерв 🔗 28
-hysteria2://bmMCW2OJrhLitXcwDHXyQQ@46.42.137.5:19443?alpn=h3&sni=se1.the-tech.studio#🇫🇮 Резерв 🔗 29
-hysteria2://bmMCW2OJrhLitXcwDHXyQQ@77.232.38.54:31251?alpn=h3&sni=tp245-de02.the-tech.studio#🇫🇮 Резерв 🔗 30
-hysteria2://bmMCW2OJrhLitXcwDHXyQQ@188.120.226.125:11443?alpn=h3&sni=tr1.the-tech.studio#🇫🇮 Резерв 🔗 31
+
 
 vless://e6b4bc67-aaa1-4288-8add-e3def2149a56@188.120.226.125:17443?security=reality&encryption=none&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&headerType=none&fp=firefox&type=tcp&sni=netherlands.the-tech.studio&sid=529f6d94d0fe7918#🇩🇪 Запас 💊 1
 vless://e6b4bc67-aaa1-4288-8add-e3def2149a56@188.120.226.125:17443?security=reality&encryption=none&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&headerType=none&fp=firefox&type=tcp&sni=netherlands.the-tech.studio&sid=529f6d94d0fe7918#🇩🇪 Запас 💊 2
